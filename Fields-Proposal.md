@@ -1,4 +1,4 @@
-## Fields Proposal
+The following are some of the recent fields we discussed for collection along with some attempts to clarify their meanings as well as how they might get populated.
 
 * name of package
   * look in project.janet / info.jdn
