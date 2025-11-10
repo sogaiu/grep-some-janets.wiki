@@ -3,5 +3,5 @@
 * [dewey search](https://phronmophobic.github.io/dewey/search.html)
 * [Gleam Packages](https://packages.gleam.run/)
 * [LuaRocks](https://luarocks.org/)
-* [npmjs.com](https://www.npmjs.com/)
 * [neovimcraft](https://neovimcraft.com/)
+* [npmjs.com](https://www.npmjs.com/)
