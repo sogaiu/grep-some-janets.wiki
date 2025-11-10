@@ -1,0 +1,5 @@
+* [Clojars](https://clojars.org/)
+* [dewey search](https://phronmophobic.github.io/dewey/search.html)
+* [Gleam Packages](https://packages.gleam.run/)
+* [LuaRocks](https://luarocks.org/)
+* [neovimcraft](https://neovimcraft.com/)
